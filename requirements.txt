@@ -1,0 +1,14 @@
+prefect==3.9.6
+numpy
+pandas
+scikit-learn
+matplotlib
+jupyter
+mlflow
+fastapi
+uvicorn
+joblib
+black
+flake8
+bandit
+pytest

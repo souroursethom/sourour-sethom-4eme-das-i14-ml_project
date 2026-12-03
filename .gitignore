@@ -1,0 +1,29 @@
+# Environnement virtuel
+venv/
+.venv/
+
+# Caches Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Fichiers confidentiels
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Fichiers de sauvegarde
+*.bak
+
+# Modeles generes automatiquement
+*.joblib
+
+# Fichiers temporaires
+*.log
+.coverage
+htmlcov/
+Churn_Modelling.csv
