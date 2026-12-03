@@ -20,6 +20,16 @@ from model_pipeline import (
 
 
 @task
+def fetch_project():
+    print("Recuperation du projet depuis GitHub...")
+    subprocess.run(
+        ["git", "pull", "--ff-only", "origin", "main"],
+        check=True,
+    )
+    print("Projet mis a jour avec succes.")
+
+
+@task
 def install_dependencies():
     subprocess.run(
         [
@@ -147,6 +157,9 @@ def clean_artifacts():
 # Flow 1 : Pipeline complet
 @flow(name="all", log_prints=True)
 def all_flow():
+    fetch_project()
+    install_dependencies()
+
     format_code()
     check_code_quality()
     check_security()
