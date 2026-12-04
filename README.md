@@ -12,6 +12,6 @@
     python3 main.py --train
     python3 main.py --evaluate
     python3 main.py --predict
-test
+test hh
 ## Résultat 
 Random Forest (100 arbres) : accuracy 0.8645 sur le jeu de test.
